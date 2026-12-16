@@ -6,7 +6,7 @@ This repository showcases my work in software testing, automation, and quality a
 
 ## How can I ensure that my code, program, or software is functional and secure?
 
-I can ensure that my software is functional and secure by implementing input validation, following secure coding practices, and conducting thorough testing. Throughout this course, I used JUnit to test valid and invalid inputs, boundary conditions, and service functionality. In Project One, I successfully executed 48 unit tests and achieved 88.7% code coverage across the project. As a security analyst, I also recognize the importance of identifying vulnerabilities early, reviewing code regularly, and continuously improving software security.
+I can ensure that my software is functional and secure by implementing input validation, following secure coding practices, and conducting thorough testing. Throughout this course, I used JUnit to test valid and invalid inputs, boundary conditions, and service functionality. In Project One, I successfully executed 48 unit tests and achieved 88.7% code coverage across the project. through out this class, I also recognize the importance of identifying vulnerabilities early, reviewing code regularly, and continuously improving software security.
 
 ## How do I interpret user needs and incorporate them into a program?
 
